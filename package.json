@@ -1,0 +1,26 @@
+{
+  "devDependencies": {
+    "prisma": "^6.19.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "mini-morning-brief",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --workspace=@mmb/api && npm run build --workspace=@mmb/web",
+    "db:generate": "prisma generate",
+    "db:migrate:deploy": "prisma migrate deploy",
+    "db:validate": "prisma validate",
+    "dev:api": "npm run dev --workspace=@mmb/api",
+    "dev:web": "npm run dev --workspace=@mmb/web",
+    "generate:sample": "python3 scripts/generate_sample_data.py",
+    "import:dry-run": "python3 importer/import_market_data.py --file data/sample-stocks.csv --dry-run",
+    "test": "npm run test --workspace=@mmb/api"
+  },
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ]
+}

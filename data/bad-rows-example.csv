@@ -1,0 +1,15 @@
+date,symbol,name,sector,open,high,low,close,volume
+2026-12-16, alphaeng ,Alpha Engineering Ltd,Capital Goods,100.00,105.00,99.00,104.00,100000
+2026-12-17,ALPHAENG,Alpha Engineering Ltd,Capital Goods,104.00,110.00,103.00,109.00,250000
+2026-12-17,ALPHAENG,Alpha Engineering Ltd,Capital Goods,104.00,110.00,103.00,109.00,250000
+2026-12-17,ALPHAENG,Alpha Engineering Ltd,Capital Goods,104.00,112.00,103.00,111.00,260000
+17-12-2026,BETAPHAR,Beta Pharmaceuticals Ltd,Healthcare,10.00,11.00,9.50,10.50,1000
+2026-12-17,BETAPHAR,Beta Pharmaceuticals Ltd,Healthcare,0.00,11.00,9.50,10.50,1000
+2026-12-17,GAMMABNK,Gamma Bank Ltd,Financial Services,10.00,11.00,10.80,10.50,1000
+2026-12-17,DELTAIT,Delta Information Systems Ltd,Information Technology,10.00,10.40,9.50,10.90,1000
+2026-12-17,EPSLFOOD,Epsilon Foods Ltd,Fast Moving Consumer Goods,10.00,11.00,9.50,10.50,-5
+2026-12-17,ZETAENRG,Zeta Energy Ltd,Energy,10.00,11.00,9.50,10.50,1000.5
+2026-12-17,,Theta Auto Components Ltd,Automobile,10.00,11.00,9.50,10.50,1000
+2026-12-17,THETAAUT,,Automobile,10.00,11.00,9.50,10.50,1000
+2026-12-17,IOTARETL,Iota Retail Ltd,,10.00,11.00,9.50,10.50,1000
+2026-12-17,IOTARETL,Iota Retail Ltd,Consumer Services,abc,11.00,9.50,10.50,1000
